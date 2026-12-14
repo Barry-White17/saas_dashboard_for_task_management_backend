@@ -11,7 +11,8 @@ const app = express();
 app.use(express.json());
 app.use(express.urlencoded({ extended: false }));
 app.use(Cors({
-  origin: 'https://saas-dashboard-for-task-management.vercel.app'
+  origin: 'https://saas-dashboard-for-task-management.vercel.app',
+  credentials: true
 }));
 
 app.use('/api/tasks', require('./routes/taskRoutes'));
