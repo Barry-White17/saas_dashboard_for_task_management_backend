@@ -67,19 +67,19 @@ npm install
 
 Standard mode:
 
-```bash
+```
 npm run start
 ```
 
 Development mode with Hot Module Replacement (HMR):
 
-```bash
+```
 npm run dev
 ```
 
 ### 4. Run backend tests
 
-```bash
+```
 npm run test
 ```
 
@@ -100,7 +100,7 @@ Run each command from its respective directory.
 
 To generate an optimized frontend production build:
 
-```bash
+```
 cd frontend
 npm run build
 ```
